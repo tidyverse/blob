@@ -1,5 +1,14 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# blob 1.3.0.9021 (2026-12-03)
+
+## Chore
+
+- Auto-update from GitHub Actions.
+
+  Run: https://github.com/tidyverse/blob/actions/runs/46987130164
+
+
 # blob 1.3.0.9020 (2026-10-11)
 
 ## Chore
