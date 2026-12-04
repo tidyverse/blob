@@ -11,7 +11,7 @@
      Edit that file and render it the usual way: rmarkdown::render(), devtools::build_readme(), or the Knit button.
      The cynkratemplate package must be installed; it supplies the output format. -->
 
-# blob
+# blob <a href="https://blob.tidyverse.org"><img src="man/figures/logo.png" align="right" height="122" alt="blob website" /></a>
 
 ## Overview
 
