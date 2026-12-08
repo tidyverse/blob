@@ -1,5 +1,40 @@
 # Changelog
 
+## blob 1.3.0.9021 (2026-12-03)
+
+### Chore
+
+- Auto-update from GitHub Actions.
+
+  Run: <https://github.com/tidyverse/blob/actions/runs/46987130164>
+
+## blob 1.3.0.9020 (2026-10-11)
+
+### Chore
+
+- Auto-update from GitHub Actions.
+
+  Run: <https://github.com/tidyverse/blob/actions/runs/38032882405>
+
+## blob 1.3.0.9019 (2026-09-29)
+
+### Chore
+
+- Auto-update from GitHub Actions.
+
+  Run: <https://github.com/tidyverse/blob/actions/runs/36388192031>
+
+## blob 1.3.0.9018 (2026-09-28)
+
+### Continuous integration
+
+- Run coverage checks after pkgdown push.
+
+### Uncategorized
+
+- Feat(ci): Render `README.md` and `index.md` in CI
+  (cynkra/cynkratemplate#118).
+
 ## blob 1.3.0.9017 (2026-09-26)
 
 ### Documentation
