@@ -1,5 +1,12 @@
 <!-- NEWS.md is maintained by https://fledge.cynkra.com, contributors should not edit this file -->
 
+# blob 1.3.0.9023 (2026-12-11)
+
+## Documentation
+
+- Autolink the inline code in the README's prose (@krlmlr, #76).
+
+
 # blob 1.3.0.9022 (2026-12-08)
 
 ## Features
